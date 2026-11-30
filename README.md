@@ -19,6 +19,17 @@ ROS 2 teleoperation node for controlling a robot using MoveIt Servo with various
 
 `teleop2servo` turns user input into `control_msgs/JointJog` (joint control) and `geometry_msgs/TwistStamped` (Cartesian control) commands for MoveIt Servo. It can optionally switch the `ros2_control` controllers and start Servo for you when you begin teleoperation, and restore them when you finish.
 
+Of course, it is possible to modify this repository to fit your needs. **PRs are welcome**!
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/772d363b-f1e6-480b-92e3-dd85c320a15a"><video src="https://github.com/user-attachments/assets/772d363b-f1e6-480b-92e3-dd85c320a15a" controls muted autoplay loop width="600"></video></a>
+</p>
+<center>
+  <a href="https://github.com/user-attachments/assets/43b9d065-14e6-4b45-9f7d-4ce06baaea00"><img width="460" height="581" alt="t2s_gamepad_preview" src="https://github.com/user-attachments/assets/43b9d065-14e6-4b45-9f7d-4ce06baaea00" /></a>
+  <a href="https://github.com/user-attachments/assets/be2e9ad3-2595-4d97-9e62-1addb68262ec"><img width="460" height="458" alt="t2s_keyboard_preview" src="https://github.com/user-attachments/assets/be2e9ad3-2595-4d97-9e62-1addb68262ec" /></a>
+</center>
+
+
 ## Features
 
 - **Two input devices:** a terminal keyboard (no extra drivers) and a gamepad (via the [`joy`](https://index.ros.org/p/joy/) package). Ready to extend and add different input devices.
