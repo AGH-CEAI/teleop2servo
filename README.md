@@ -9,6 +9,11 @@
     <img src="docs/devices.svg" alt="Gamepad and keyboard" width="640"/>
 </p>
 
+---
+
+**TL;DR**: a ROS 2 package which takes 🎮/⌨️ as an input and sends `TwistStamped` or `JointJog` messages for 🦾/🤖.
+
+---
 
 ROS 2 teleoperation node for controlling a robot using MoveIt Servo with various input devices.
 
