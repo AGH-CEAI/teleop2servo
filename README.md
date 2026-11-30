@@ -24,10 +24,10 @@ Of course, it is possible to modify this repository to fit your needs. **PRs are
 <p align="center">
   <a href="https://github.com/user-attachments/assets/772d363b-f1e6-480b-92e3-dd85c320a15a"><video src="https://github.com/user-attachments/assets/772d363b-f1e6-480b-92e3-dd85c320a15a" controls muted autoplay loop width="600"></video></a>
 </p>
-<center>
-  <a href="https://github.com/user-attachments/assets/43b9d065-14e6-4b45-9f7d-4ce06baaea00"><img width="460" height="581" alt="t2s_gamepad_preview" src="https://github.com/user-attachments/assets/43b9d065-14e6-4b45-9f7d-4ce06baaea00" /></a>
-  <a href="https://github.com/user-attachments/assets/be2e9ad3-2595-4d97-9e62-1addb68262ec"><img width="460" height="458" alt="t2s_keyboard_preview" src="https://github.com/user-attachments/assets/be2e9ad3-2595-4d97-9e62-1addb68262ec" /></a>
-</center>
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/43b9d065-14e6-4b45-9f7d-4ce06baaea00"><img width="640" height="808" alt="t2s_gamepad_preview" src="https://github.com/user-attachments/assets/43b9d065-14e6-4b45-9f7d-4ce06baaea00" /></a>
+  <a href="https://github.com/user-attachments/assets/be2e9ad3-2595-4d97-9e62-1addb68262ec"><img width="640" height="637" alt="t2s_keyboard_preview" src="https://github.com/user-attachments/assets/be2e9ad3-2595-4d97-9e62-1addb68262ec" /></a>
+</p>
 
 
 ## Features
