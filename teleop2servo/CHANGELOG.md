@@ -8,6 +8,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+### Changed
+### Deprecated
+### Removed
+### Fixed
+### Security
+
+## [v0.1.0-humble]
+
+### Added
 
 * [PR-15](https://github.com/AGH-CEAI/teleop2servo/pull/15) - Add go-home button and procedure.
 * [PR-13](https://github.com/AGH-CEAI/teleop2servo/pull/13) - Add gripper control from the teleop device.
